@@ -47,9 +47,11 @@ Most skills started as copies of upstream repos. The copies here are forks: many
 
 ## Matt Pocock merge baseline
 
-Reviewed on 2026-11-13 against [5863806dd4e15c63174bee4e7515a4256792ecfa](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa). The previous review was [5beb35b](https://github.com/mattpocock/skills/tree/5beb35b040e3de97e54fa9e386d7e42d15c295c2) on 2026-10-23. This records the upstream revision reviewed, including deliberately skipped changes. It is not a claim that the copies match upstream. For the next merge, compare upstream changes since that revision with these local copies and reconcile by intent. The original import revision was not recorded.
+Reviewed on 2026-11-30 against [255351f0a1d3a3a1b6fcf87200c1110f5e8c5777](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777). The previous review was [5863806](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa) on 2026-11-13. This records the upstream revision reviewed, including deliberately skipped changes. It is not a claim that the copies match upstream. For the next merge, compare upstream changes since that revision with these local copies and reconcile by intent. The original import revision was not recorded.
 
 Skipped in the 2026-11-13 review: the GitHub and GitLab tracker template fixes (only the Plane tracker is installed), the setup offer to rename legacy `CONTEXT` files to `GLOSSARY` names (local rule keeps them in place), and the in-progress `software-factory` skill.
+
+Skipped in the 2026-11-30 review: the in-progress `chief-of-staff` and `software-factory` skills, and upstream's repo tooling (changesets, the frontmatter check script and its workflow).
 
 Local differences to preserve:
 
@@ -66,11 +68,11 @@ Run the wizard helper regression checks with `python3 .agents/skills/wizard/temp
 
 ## Other source baselines
 
-Reviewed on 2026-11-13. These copies match upstream at the listed revision except where noted.
+Reviewed on 2026-11-30. These copies match upstream at the listed revision except where noted.
 
 | Source | Revision | Skills | Local differences |
 | --- | --- | --- | --- |
-| [backnotprop/pstack](https://github.com/backnotprop/pstack) | [97de40d](https://github.com/backnotprop/pstack/tree/97de40dcca2fa396124c3e70a1d8cc28005f60a3) | bro, how, typescript-best-practices, unslop | `how` drops the pointer to the `poteto-mode` skill, which is not installed. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [96608e0](https://github.com/DietrichGebert/ponytail/tree/96608e078b2d5ea607c5c3b8b5a54d1c1fba6846) | ponytail | None. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [b4bff16](https://github.com/pbakaus/impeccable/tree/b4bff1626c344067788c2679f048a20057c7cc5a) | impeccable (from `.agents/skills/impeccable`) | None. |
-| [anthropics/skills](https://github.com/anthropics/skills) | [2c5958e](https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579) | frontend-design | None. |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | [3d02484](https://github.com/backnotprop/pstack/tree/3d02484fd5f14d624160d7b07cefbffd5e667550) | bro, how, typescript-best-practices, unslop | None. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [ebd8654](https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10) | ponytail | None. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [89dd7ea](https://github.com/pbakaus/impeccable/tree/89dd7ea1627fa5a68fc528212293fa9e46ee8972) | impeccable (from `.agents/skills/impeccable`) | None. |
+| [anthropics/skills](https://github.com/anthropics/skills) | [e4bb5d9](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba) | frontend-design | None. |
