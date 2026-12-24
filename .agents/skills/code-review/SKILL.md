@@ -18,7 +18,7 @@ Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for 
 
 Whatever the user said is the fixed point (a commit SHA, branch name, tag, `main`, `HEAD~5`, etc.). If they didn't specify one, ask for it.
 
-The diff is `git diff --merge-base <fixed-point>` plus the untracked files (`git ls-files --others --exclude-standard`). List the commits with `git log <fixed-point>..HEAD --oneline`.
+The diff is `git diff --merge-base <fixed-point> -- ':/' ':(top,exclude,glob)**/.scratch/**'` plus the untracked files (`git ls-files --others --exclude-standard -- ':/' ':(top,exclude,glob)**/.scratch/**'`). Both leave out every `.scratch/` folder, where local specs and tickets live. List the commits with `git log <fixed-point>..HEAD --oneline`.
 
 Before going further, confirm the fixed point resolves (`git rev-parse <fixed-point>`) and the diff is non-empty. A bad ref or empty diff should fail here, not inside two parallel sub-agents.
 
@@ -30,6 +30,8 @@ Look for the originating spec, in this order:
 2. A path the user passed as an argument.
 3. A spec file under `docs/`, `specs/`, or `.scratch/` matching the branch name or feature.
 4. If nothing is found, ask the user where the spec is. If they say there isn't one, the **Spec** sub-agent will skip and report "no spec available".
+
+When the user or calling skill names a whole spec, every one of its tickets is in scope, even if commit messages name single tickets. When the source is a ticket, also read the spec it names: its `**Spec:**` line, its Plane parent, or a spec path in its description. The ticket sets the scope of the review, and the spec is background.
 
 ### 3. Identify the standards sources
 
@@ -68,7 +70,7 @@ Issue both sub-agent calls together, in the foreground, and aggregate the report
 **Spec sub-agent prompt** should include:
 
 - Both diff commands and the commit list.
-- The path or fetched contents of the spec.
+- The path or fetched contents of the spec. When the source is a ticket, include the ticket too, and say that only its requirements can be missing or partial. Another ticket's work is not a finding when it is absent, but is scope creep when the diff includes it.
 - The brief: "Report: (a) requirements the spec asked for that are missing or partial; (b) behaviour in the diff that wasn't asked for (scope creep); (c) requirements that look implemented but where the implementation looks wrong. Quote the spec line for each finding."
 
 If the spec is missing, skip the Spec sub-agent and note this in the final report.

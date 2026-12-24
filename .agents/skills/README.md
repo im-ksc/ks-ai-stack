@@ -53,13 +53,15 @@ Skipped in the 2026-11-13 review: the GitHub and GitLab tracker template fixes (
 
 Skipped in the 2026-11-30 review: the in-progress `chief-of-staff` and `software-factory` skills, and upstream's repo tooling (changesets, the frontmatter check script and its workflow).
 
-Skipped in the 2026-12-24 review: `/implement` committing and reviewing its own work, the GitHub, GitLab, and local tracker template changes, the GitLab merge request line in setup, the in-progress `perfect-docs` and `ea` (formerly `chief-of-staff`) skills, and upstream's repo tooling. The local line in `teach` about its separate glossary was removed along with upstream's unused `GLOSSARY-FORMAT.md`; the [domain guide](setup-matt-pocock-skills/domain.md) still states that rule.
+Skipped in the 2026-12-24 review: `/implement` committing and reviewing its own work, the GitHub, GitLab, and local tracker template changes, the GitLab merge request line in setup, the in-progress `perfect-docs` and `ea` (formerly `chief-of-staff`) skills, and upstream's repo tooling.
 
 Local differences to preserve:
 
 - `/lazy` plans and stops for a separate `/implement` invocation. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests.
-- Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, and tracker changes need explicit requests.
+- Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, PR comments, and tracker changes need explicit requests.
 - Published work uses Plane Engineering. New specs, tickets, and maps require publication approval; declined publication uses the invoking skill's local fallback. Specs use Backlog without readiness labels; accepted triage uses Todo.
+- `/code-review` leaves every `.scratch/` folder out of the reviewed diff and follows a ticket to its spec, with the ticket setting the scope. `/implement-spec` runs it from the integration checkout, with the whole spec in scope. Tickets name their source spec, since upstream's local tracker guide is not installed.
+- `/teach` keeps its learning glossary separate from the project glossary.
 - Interviews prefer the harness question tool when available and permitted.
 - New projects use `GLOSSARY` names. Existing `CONTEXT` glossaries remain supported in place. The [domain guide](setup-matt-pocock-skills/domain.md) defines selection and ambiguity handling.
 - Keep the flat skill layout, the Claude symlink, and `resolving-merge-conflicts`, which upstream removed. Upstream skills outside the catalog are not installed.
