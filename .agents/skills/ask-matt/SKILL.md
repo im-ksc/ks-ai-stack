@@ -12,7 +12,7 @@ Before stating what a skill does or recommending a step be skipped, read that sk
 
 For the planning-only entry point, suggest `/lazy`. It stops for a separate, manual `/implement` invocation. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md); references to `GLOSSARY.md` below mean the selected glossary, including an existing `CONTEXT.md`.
 
-A **flow** is a path through the skills. Most paths run along one **main flow**, and two **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
+A **flow** is a path through the skills. Most paths run along one **main flow**, and three **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
 
 ## The main flow: idea → ship
 
@@ -25,11 +25,11 @@ The route most work travels. You have an idea and want it built.
    - **`/handoff`** back what you learned, and reference it from the original idea thread.
 3. **Branch: is this a multi-session build?**
    - **Yes** → **`/to-spec`** (turn the thread into a spec), then **`/to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. Both skills ask before creating Plane Engineering work and save locally under `.scratch/<feature>/` when declined. Then suggest one of two implementation modes and stop for the user to invoke it:
-     - **`/implement`** per ticket, **`/clear`ing context between each one**. Locally, that's one file per ticket under `.scratch/<feature>/issues/`, worked blockers-first by hand. In Plane, native blocking links identify tickets whose blockers are done. Each ticket is self-contained, so the last one's context is disposable.
+     - **`/implement`** per ticket, **`/clear`ing context between each one**. Locally, that's one file per ticket under `.scratch/<feature>/issues/`, worked blockers-first by hand. In Plane, native blocking links identify tickets whose blockers are done. Each run needs only its ticket and the spec, so the last one's context is disposable.
      - **`/implement-spec`** for the whole spec in one run. It reads the tickets as a **task graph**, runs implementer subagents across the ready **frontier** in parallel, and lands everything on one **integration branch**. Reach for it when you'd rather orchestrate the build than drive each ticket yourself.
    - **No** → suggest **`/implement`** in this context window and stop. The user invokes it manually.
 
-   Both modes apply **`/ponytail`** and use **`/tdd`** where appropriate. `/implement` implements and validates only; reviews, commits, and pushes need separate requests. Invoking `/implement-spec` authorizes its local branches, commits, merges, and one final **`/code-review`** over the integration branch. Pushes, PR creation or readiness changes, and tracker changes still need explicit requests. Reach for **`/tdd`** directly for test-first work and **`/code-review`** directly for a two-axis review against a fixed point.
+   Both modes apply **`/ponytail`** and use **`/tdd`** where appropriate. `/implement` implements and validates only; reviews, commits, and pushes need separate requests. Invoking `/implement-spec` authorizes its local branches, commits, merges, and one final **`/code-review`** over the integration branch. Pushes, PR creation or readiness changes, PR comments, and tracker changes still need explicit requests. Reach for **`/tdd`** directly for test-first work and **`/code-review`** directly for a two-axis review against a fixed point.
 
    When the work goes up as a pull request, **`/pr`** shapes the body: the smallest visual that shows the change, before/after evidence that it works, and a one-way or two-way door call. It's model-invoked, so the agent reaches for it whenever it writes a PR.
 
@@ -37,7 +37,7 @@ The route most work travels. You have an idea and want it built.
 
 ### Context hygiene
 
-Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead.
+Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket and its spec. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead.
 
 The limit on this is the **[smart zone](https://www.aihero.dev/ai-coding-dictionary/smart-zone)**: the window (~150k tokens on state-of-the-art models) within which the model still reasons sharply. If a session approaches it before `/to-tickets`, don't push on degraded; `/compact` at the nearest phase boundary and carry on (see Phase boundaries).
 

@@ -5,7 +5,7 @@ How the engineering skills consume a project's glossary and architecture decisio
 ## Choose the glossary
 
 1. Follow an explicit glossary location in the project's `AGENTS.md`, `CLAUDE.md`, or `docs/agents/domain.md`. When this file is installed as that project guide, record the selected location here.
-2. Otherwise, inspect `GLOSSARY.md` and `GLOSSARY-MAP.md`, plus the legacy `CONTEXT.md` and `CONTEXT-MAP.md`. A map points to the relevant per-context glossaries. Continue reading and updating an existing convention in place.
+2. Otherwise, inspect `GLOSSARY.md` and `GLOSSARY-MAP.md`, plus the legacy `CONTEXT.md` and `CONTEXT-MAP.md`. Ignore a `CONTEXT.md` that is not a glossary of domain terms, such as an agent context file that `CLAUDE.md` links to. A map points to the relevant per-context glossaries. Continue reading and updating an existing convention in place.
 3. If both conventions exist without a configured authority, ask which is authoritative before writing. Read both as needed to identify the ambiguity. Do not rename files or maintain duplicate glossaries automatically.
 4. When no glossary is configured and neither convention exists, use `GLOSSARY.md` for a new glossary, or `GLOSSARY-MAP.md` for a confirmed multi-context layout. Create these lazily when a term is resolved, not just because they are absent.
 

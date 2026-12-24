@@ -24,13 +24,13 @@ Look at the current repo to understand its starting state. Read whatever exists;
 - `docs/adr/` and any `src/*/docs/adr/` directories
 - `docs/agents/`: does this skill's prior output already exist?
 - Is the `triage` skill installed? (a `triage` skill folder alongside this one, or `triage` in your available skills.) This decides whether the label section runs.
-- Monorepo signals: a `pnpm-workspace.yaml`, a `workspaces` field in `package.json`, or a populated `packages/*` with its own `src/`. These are present only in a genuinely large multi-package repo; their absence means single-context, which is almost every repo.
+- [Bounded contexts](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense. Almost every repo has just one.
 
 ### 2. Present findings and ask
 
 Summarise what's present and what's missing. Then take the sections in order. One section, one answer, then the next.
 
-Lead each section with the recommended answer so the user can accept it in a word. Give a one-line explainer only when the choice genuinely branches; skip the section entirely when exploration already settled it (triage labels when `triage` isn't installed, domain layout when there's no monorepo).
+Lead each section with the recommended answer so the user can accept it in a word. Give a one-line explainer only when the choice genuinely branches; skip the section entirely when exploration already settled it (triage labels when `triage` isn't installed, domain layout when there's only one bounded context).
 
 Published work uses [Plane Engineering](./issue-tracker-plane.md). This setup does not choose a tracker.
 
@@ -44,7 +44,7 @@ The defaults are `needs-triage`, `needs-info`, and `wontfix`. On **yes**, write 
 
 **Domain docs.** Keep an existing or explicitly configured glossary convention. If both conventions exist without a clear authority, ask before writing. For a new project, default to **single-context**, one `GLOSSARY.md` and `docs/adr/` at the repo root.
 
-Offer **multi-context**, a root `GLOSSARY-MAP.md` pointing to per-context glossaries, only when exploration found monorepo signals. Then confirm the layout. Keep existing `CONTEXT` maps and filenames in place.
+Offer **multi-context**, a root `GLOSSARY-MAP.md` pointing to per-context glossaries, only when exploration found several bounded contexts. Then confirm the layout. Keep existing `CONTEXT` maps and filenames in place.
 
 ### 3. Confirm and edit
 
@@ -90,4 +90,4 @@ Then write the docs files using the seed templates in this skill folder as a sta
 
 ### 5. Done
 
-Tell the user the setup is complete and which engineering skills will now read from these files. Mention they can edit `docs/agents/*.md` directly later; re-running this skill is only necessary if they want to change labels or domain layout.
+Tell the user the setup is complete. Mention they can edit `docs/agents/*.md` directly later; re-running this skill is only necessary if they want to change labels or domain layout.

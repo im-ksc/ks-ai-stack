@@ -59,7 +59,7 @@ Iterate until the user approves the breakdown.
 
 After the user approves the breakdown, ask whether to add the tickets to Plane Engineering. Then use the chosen destination:
 
-- **Yes:** publish one Plane work item per ticket in dependency order. Link each to its source spec as a child when the spec is in Plane, and add native `blocked_by` relations to its blockers. Leave labels unset.
+- **Yes:** publish one Plane work item per ticket in dependency order. Link each to its source spec as a child when the spec is in Plane, or name the local spec's path in the description, and add native `blocked_by` relations to its blockers. Leave labels unset.
 - **No:** write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Each file's "Blocked by" lists the numbers/titles it depends on. Use the per-ticket file template below: one ticket per file, never a single combined file.
 
 Return the Plane identifiers or local paths for review. The user starts `/implement` manually.
@@ -73,6 +73,8 @@ Do NOT close or modify any parent issue.
 # <NN>: <Ticket title>
 
 **What to build:** the end-to-end behaviour this ticket makes work, from the user's perspective, not a layer-by-layer implementation list.
+
+**Spec:** the path or `ENG-N` identifier of the source spec, or "None".
 
 **Blocked by:** the numbers/titles of the tickets that gate this one, or "None (can start immediately)".
 

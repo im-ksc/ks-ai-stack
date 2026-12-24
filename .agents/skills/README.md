@@ -47,17 +47,21 @@ Most skills started as copies of upstream repos. The copies here are forks: many
 
 ## Matt Pocock merge baseline
 
-Reviewed on 2026-11-30 against [255351f0a1d3a3a1b6fcf87200c1110f5e8c5777](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777). The previous review was [5863806](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa) on 2026-11-13. This records the upstream revision reviewed, including deliberately skipped changes. It is not a claim that the copies match upstream. For the next merge, compare upstream changes since that revision with these local copies and reconcile by intent. The original import revision was not recorded.
+Reviewed on 2026-12-24 against [688f28b1fffc493a91d0d92f4a41ec1a8a853194](https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194). The previous review was [255351f](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777) on 2026-11-30. This records the upstream revision reviewed, including deliberately skipped changes. It is not a claim that the copies match upstream. For the next merge, compare upstream changes since that revision with these local copies and reconcile by intent. The original import revision was not recorded.
 
 Skipped in the 2026-11-13 review: the GitHub and GitLab tracker template fixes (only the Plane tracker is installed), the setup offer to rename legacy `CONTEXT` files to `GLOSSARY` names (local rule keeps them in place), and the in-progress `software-factory` skill.
 
 Skipped in the 2026-11-30 review: the in-progress `chief-of-staff` and `software-factory` skills, and upstream's repo tooling (changesets, the frontmatter check script and its workflow).
 
+Skipped in the 2026-12-24 review: `/implement` committing and reviewing its own work, the GitHub, GitLab, and local tracker template changes, the GitLab merge request line in setup, the in-progress `perfect-docs` and `ea` (formerly `chief-of-staff`) skills, and upstream's repo tooling.
+
 Local differences to preserve:
 
 - `/lazy` plans and stops for a separate `/implement` invocation. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests.
-- Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, and tracker changes need explicit requests.
+- Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, PR comments, and tracker changes need explicit requests.
 - Published work uses Plane Engineering. New specs, tickets, and maps require publication approval; declined publication uses the invoking skill's local fallback. Specs use Backlog without readiness labels; accepted triage uses Todo.
+- `/code-review` leaves every `.scratch/` folder out of the reviewed diff and follows a ticket to its spec, with the ticket setting the scope. `/implement-spec` runs it from the integration checkout, with the whole spec in scope. Tickets name their source spec, since upstream's local tracker guide is not installed.
+- `/teach` keeps its learning glossary separate from the project glossary.
 - Interviews prefer the harness question tool when available and permitted.
 - New projects use `GLOSSARY` names. Existing `CONTEXT` glossaries remain supported in place. The [domain guide](setup-matt-pocock-skills/domain.md) defines selection and ambiguity handling.
 - Keep the flat skill layout, the Claude symlink, and `resolving-merge-conflicts`, which upstream removed. Upstream skills outside the catalog are not installed.
@@ -68,11 +72,11 @@ Run the wizard helper regression checks with `python3 .agents/skills/wizard/temp
 
 ## Other source baselines
 
-Reviewed on 2026-11-30. These copies match upstream at the listed revision except where noted.
+Reviewed on 2026-12-24. These copies match upstream at the listed revision except where noted.
 
 | Source | Revision | Skills | Local differences |
 | --- | --- | --- | --- |
-| [backnotprop/pstack](https://github.com/backnotprop/pstack) | [3d02484](https://github.com/backnotprop/pstack/tree/3d02484fd5f14d624160d7b07cefbffd5e667550) | bro, how, typescript-best-practices, unslop | None. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [ebd8654](https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10) | ponytail | None. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [89dd7ea](https://github.com/pbakaus/impeccable/tree/89dd7ea1627fa5a68fc528212293fa9e46ee8972) | impeccable (from `.agents/skills/impeccable`) | None. |
-| [anthropics/skills](https://github.com/anthropics/skills) | [e4bb5d9](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba) | frontend-design | None. |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | [240423f](https://github.com/backnotprop/pstack/tree/240423f155871c2748a59cab0d15aa5b2914fbda) | bro, how, typescript-best-practices, unslop | None. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [c018488](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67) | ponytail | None. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [d249d81](https://github.com/pbakaus/impeccable/tree/d249d81c6eee11a529a1c51c6cf1a741b0d43558) | impeccable (from `.agents/skills/impeccable`) | None. |
+| [anthropics/skills](https://github.com/anthropics/skills) | [719bc4d](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) | frontend-design | None. |
