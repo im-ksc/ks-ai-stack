@@ -12,7 +12,7 @@ Explicit invocation authorizes task-owned local integration and worker branches,
 
 Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references or the approved local spec and ticket files. Read full work items and comments or linked local context. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md).
 
-Start every subagent with a fresh context window. Communicate with subagents through **context pointers** to the spec, tickets, research, and commits. Run independent implementers in the background where supported. Use the harness's worktree and subagent tools when available.
+Delegate all hands-on work, including debugging, to subagents, each started with a fresh context window. Communicate with subagents through **context pointers** to the spec, tickets, research, and commits. Run independent implementers in the background where supported. Use the harness's worktree and subagent tools when available.
 
 ## Steps
 
@@ -23,5 +23,5 @@ Start every subagent with a fresh context window. Communicate with subagents thr
 5. Integrate each completed ticket with a merger subagent. Serialize merges into the integration branch, resolve conflicts by intent, and run the affected checks. A failed worker or integration does not complete the ticket or unblock its dependents.
 6. Recompute the frontier after each successful integration and dispatch newly unblocked tickets. Track completed work in the orchestration session even when tracker writes have not been authorized.
 7. Once all ticket work is integrated, run the full required validation and [code-review](../code-review/SKILL.md) against the recorded base commit. Resolve actionable findings through one fresh implementer subagent, integrate the fixes, and rerun the affected checks.
-8. If the user explicitly requested publication, follow that request. When opening a PR, use [pr](../pr/SKILL.md) and describe the completed spec and tickets. Create a draft only after the branch has a diff. Changing readiness or closing tracker items also requires an explicit request. Without those requests, report the local integration branch, validation, completed ticket identifiers, and any outstanding publication or tracker actions.
+8. If the user explicitly requested publication, follow that request. When opening a PR, use [pr](../pr/SKILL.md) and describe the completed spec and tickets. Create a draft only after the branch has a diff. When asked to mark a draft ready, first rewrite its body to match the finished work, keeping its closing references, and comment the code review's reports on it. Changing readiness or closing tracker items also requires an explicit request. Without those requests, report the local integration branch, validation, completed ticket identifiers, and any outstanding publication or tracker actions.
 9. Remove only task-owned worker worktrees after confirming their changes are integrated and no uncommitted work remains. Keep the integration checkout available for review. Preserve any failed or dirty worktree that still contains needed work and report its location.

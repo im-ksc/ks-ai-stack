@@ -17,5 +17,5 @@ Use Plane MCP tools. List projects and select the one named `Engineering` with i
 
 - Create the map as an Engineering work item. Create each decision ticket with the map's ID as `parent` and use Plane's native `blocked_by` relation for dependencies.
 - Find children with `workitem list` and `childOf("ENG-N")`, then inspect relations and assignees to find open, unblocked, unclaimed tickets.
-- Claim a ticket with `workitem manage_assignee`. On resolution, post the answer with `workitem_comment create`, move it to `Done`, and update the map's Decisions-so-far section.
+- Claim a ticket with `workitem manage_assignee`. On resolution, post the answer with `workitem_comment create`, move it to `Done`, and add a context pointer under the map's `## Decisions so far` heading.
 - Resolve or create `wayfinder:map` and `wayfinder:<type>` labels only when that flow uses them.

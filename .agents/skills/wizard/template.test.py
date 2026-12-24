@@ -81,6 +81,14 @@ class WizardHelpers(unittest.TestCase):
         (self.root / '.env').write_text('API_VALUE="literal $PLACEHOLDER"\n')
         self.run_bash('ask API_VALUE "Value:"\n[[ "$API_VALUE" == "replacement" ]]', stdin='replacement\n')
 
+    def test_enter_on_undecodable_saved_value_asks_again(self):
+        (self.root / '.env').write_text('API_VALUE="literal $PLACEHOLDER"\n')
+        for prompt in ['ask', 'ask_secret']:
+            with self.subTest(prompt=prompt):
+                result = self.run_bash(f'{prompt} API_VALUE "Value:"\n[[ "$API_VALUE" == "replacement" ]]',
+                                       stdin='\nreplacement\n')
+                self.assertIn("couldn't read the saved API_VALUE", result.stdout + result.stderr)
+
     def test_non_terminal_clear_leaves_logs_readable(self):
         self.assertEqual(self.run_bash('_clear').stdout, '')
 
