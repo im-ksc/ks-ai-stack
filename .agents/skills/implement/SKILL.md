@@ -10,10 +10,10 @@ Implement the work described by the user in the spec or tickets.
 
 If passed a ticket reference, read it (and its spec, if any) and state its title before building. Ask if the reference is ambiguous.
 
-Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references. Read the full work item and comments before building. If given a local spec or ticket path, read that file and its linked local context.
+Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references. Read the full work item and comments before building. Follow its GitHub issue rule when Plane is not connected. If given a local spec or ticket path, read that file and its linked local context.
 
 For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another. Skip /tdd for changes ponytail calls trivial.
 
-Before you change behaviour, use /tdd.
+Before you change behaviour, use /tdd. Test seams named in the `/lazy` plan or the spec count as confirmed once the user invokes `/implement`.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.

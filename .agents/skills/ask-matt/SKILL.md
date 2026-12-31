@@ -10,7 +10,7 @@ You don't remember every skill, so ask.
 
 Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md. The summaries here are for orientation only.
 
-For the planning-only entry point, suggest `/lazy`. It stops for a separate, manual `/implement` invocation. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md); references to `GLOSSARY.md` below mean the selected glossary, including an existing `CONTEXT.md`.
+For the planning-only entry point, suggest `/lazy`. For larger changes it asks whether you want a spec or a short plan. It stops for a separate, manual `/implement` invocation. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md); references to `GLOSSARY.md` below mean the selected glossary, including an existing `CONTEXT.md`.
 
 A **flow** is a path through the skills. Most paths run along one **main flow**, and three **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
 
@@ -45,7 +45,7 @@ The limit on this is the **[smart zone](https://www.aihero.dev/ai-coding-diction
 
 A starting situation that generates work, then merges onto the main flow.
 
-- **Bugs and requests piling up** → **`/triage`**. It moves issues through triage roles and produces agent-ready issues, which **`/implement`** later picks up.
+- **Bugs and requests piling up** → **`/triage`**. It moves issues through triage roles, confirming with you before each write to Plane, and produces agent-ready issues, which **`/implement`** later picks up.
 
   Triage is only for issues **you didn't create**: bug reports, incoming feature requests, anything that arrives raw. Tickets that `/to-tickets` produced are already agent-ready, so **don't triage them**.
 

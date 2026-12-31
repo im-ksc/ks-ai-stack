@@ -57,9 +57,11 @@ Skipped in the 2026-12-24 review: `/implement` committing and reviewing its own 
 
 Local differences to preserve:
 
-- `/lazy` plans and stops for a separate `/implement` invocation. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests. `/implement` and `/implement-spec` skip `/tdd` for changes ponytail calls trivial.
+- `/lazy` plans and stops for a separate `/implement` invocation. For larger changes it asks whether to write a spec or a short plan. Short plans name the test seams, and invoking `/implement` confirms them. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests. `/implement` and `/implement-spec` skip `/tdd` for changes ponytail calls trivial.
 - Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, PR comments, and tracker changes need explicit requests.
-- Published work uses Plane Engineering. New specs, tickets, and maps require publication approval; declined publication uses the invoking skill's local fallback. Specs use Backlog without readiness labels; accepted triage uses Todo.
+- Published work uses Plane Engineering. New specs, tickets, and maps require publication approval; declined publication uses the invoking skill's local fallback. New items go to Backlog, assigned to the user, without readiness labels. Skills ask for the module and cycle once per batch and set a story point estimate. The [Plane guide](setup-matt-pocock-skills/issue-tracker-plane.md) has the full rules.
+- `/triage` confirms every write to Plane, and accepted work uses Todo. `/wayfinder` asks before deleting a ticket and leaves new decision tickets unassigned.
+- `/code-review`, `/implement`, and `/implement-spec` read GitHub issues only when Plane is not connected.
 - `/code-review` leaves every `.scratch/` folder out of the reviewed diff and follows a ticket to its spec, with the ticket setting the scope. `/implement-spec` runs it from the integration checkout, with the whole spec in scope. Tickets name their source spec, since upstream's local tracker guide is not installed.
 - `/teach` keeps its learning glossary separate from the project glossary.
 - Interviews prefer the harness question tool when available and permitted.

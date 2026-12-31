@@ -10,7 +10,7 @@ Implement an approved spec and its tickets on one **integration branch**. Ticket
 
 Explicit invocation authorizes task-owned local integration and worker branches, local commits and merges, one final two-axis review, and fixes to its findings. Pushes, PR creation or readiness changes, PR comments, and tracker changes require an explicit user request. Otherwise, read the tracker and report completion without modifying it.
 
-Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references or the approved local spec and ticket files. Read full work items and comments or linked local context. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md).
+Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references, its GitHub issue rule when Plane is not connected, or the approved local spec and ticket files. Read full work items and comments or linked local context. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md).
 
 Delegate all hands-on work, including debugging, to subagents, each started with a fresh context window. Communicate with subagents through **context pointers** to the spec, tickets, research, and commits. Run independent implementers in the background where supported. Use the harness's worktree and subagent tools when available.
 
