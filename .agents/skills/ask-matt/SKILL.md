@@ -10,7 +10,7 @@ You don't remember every skill, so ask.
 
 Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md. The summaries here are for orientation only.
 
-For the planning-only entry point, suggest `/lazy`. It stops for a separate, manual `/implement` invocation. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md); references to `GLOSSARY.md` below mean the selected glossary, including an existing `CONTEXT.md`.
+For the planning-only entry point, suggest `/lazy`. For larger changes it asks whether you want a spec or a short plan. It stops for a separate, manual `/implement` invocation. Resolve the project glossary using the [glossary rules](../setup-matt-pocock-skills/domain.md); references to `GLOSSARY.md` below mean the selected glossary, including an existing `CONTEXT.md`.
 
 A **flow** is a path through the skills. Most paths run along one **main flow**, and three **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
 
@@ -29,7 +29,7 @@ The route most work travels. You have an idea and want it built.
      - **`/implement-spec`** for the whole spec in one run. It reads the tickets as a **task graph**, runs implementer subagents across the ready **frontier** in parallel, and lands everything on one **integration branch**. Reach for it when you'd rather orchestrate the build than drive each ticket yourself.
    - **No** → suggest **`/implement`** in this context window and stop. The user invokes it manually.
 
-   Both modes apply **`/ponytail`** and use **`/tdd`** where appropriate. `/implement` implements and validates only; reviews, commits, and pushes need separate requests. Invoking `/implement-spec` authorizes its local branches, commits, merges, and one final **`/code-review`** over the integration branch. Pushes, PR creation or readiness changes, PR comments, and tracker changes still need explicit requests. Reach for **`/tdd`** directly for test-first work and **`/code-review`** directly for a two-axis review against a fixed point.
+   Both modes apply **`/ponytail`** and use **`/tdd`** before changing behaviour, except for changes ponytail calls trivial or when the plan or spec says "no tests needed". `/implement` implements and validates only; reviews, commits, and pushes need separate requests. Invoking `/implement-spec` authorizes its local branches, commits, merges, and one final **`/code-review`** over the integration branch. Pushes, PR creation or readiness changes, PR comments, and tracker changes still need explicit requests. Reach for **`/tdd`** directly for test-first work and **`/code-review`** directly for a two-axis review against a fixed point.
 
    When the work goes up as a pull request, **`/pr`** shapes the body: the smallest visual that shows the change, before/after evidence that it works, and a one-way or two-way door call. It's model-invoked, so the agent reaches for it whenever it writes a PR.
 
@@ -45,7 +45,7 @@ The limit on this is the **[smart zone](https://www.aihero.dev/ai-coding-diction
 
 A starting situation that generates work, then merges onto the main flow.
 
-- **Bugs and requests piling up** → **`/triage`**. It moves issues through triage roles and produces agent-ready issues, which **`/implement`** later picks up.
+- **Bugs and requests piling up** → **`/triage`**. It moves issues through triage roles, confirming with you before each write to Plane, and produces agent-ready issues, which **`/implement`** later picks up.
 
   Triage is only for issues **you didn't create**: bug reports, incoming feature requests, anything that arrives raw. Tickets that `/to-tickets` produced are already agent-ready, so **don't triage them**.
 

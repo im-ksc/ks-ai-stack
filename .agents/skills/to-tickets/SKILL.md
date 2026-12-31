@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet vertical slices, each declaring the tickets that **block** it.
 
-Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for published tickets.
+Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for published tickets, and follow its GitHub issue rule when reading issue references.
 
 ## Process
 
@@ -59,14 +59,14 @@ Iterate until the user approves the breakdown.
 
 After the user approves the breakdown, ask whether to add the tickets to Plane Engineering. Then use the chosen destination:
 
-- **Yes:** publish one Plane work item per ticket in dependency order. Link each to its source spec as a child when the spec is in Plane, or name the local spec's path in the description, and add native `blocked_by` relations to its blockers. Leave labels unset.
+- **Yes:** publish one Plane work item per ticket in dependency order, by the guide's rules for new work items. Link each to its source spec as a child when the spec is in Plane, or name the local spec's path in the description, and add native `blocked_by` relations to its blockers. Leave labels unset.
 - **No:** write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Each file's "Blocked by" lists the numbers/titles it depends on. Use the per-ticket file template below: one ticket per file, never a single combined file.
 
 Return the Plane identifiers or local paths for review. The user starts `/implement` manually.
 
 Work the **frontier**: any ticket whose blockers are all done. For a purely linear chain that means top to bottom.
 
-Do NOT close or modify any parent issue.
+Do NOT close or modify any parent issue, with one exception: when tickets are published under a Plane spec that has an estimate, clear the spec's estimate so the work isn't counted twice. Then re-read the spec, and if the estimate is still there, ask the user to clear it.
 
 <local-ticket-template>
 

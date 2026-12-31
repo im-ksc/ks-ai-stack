@@ -17,7 +17,7 @@ Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for 
 Check with the user that these seams match their expectations.
 
 3. Write the spec using the template below and show the draft to the user. Ask whether to add it to Plane Engineering.
-   - **Yes:** create a Backlog work item without a readiness label. Return its `ENG-N` identifier and location for review.
+   - **Yes:** create a work item by the guide's rules for new work items, without a readiness label. Return its `ENG-N` identifier and location for review.
    - **No:** save the spec at `.scratch/<feature-slug>/spec.md` in the project and return the path for review.
 
 Stop after either outcome. The user starts `/implement` manually after reviewing the spec.
@@ -65,6 +65,7 @@ Exception: if a prototype produced a snippet that encodes a decision more precis
 A list of testing decisions that were made. Include:
 
 - A description of what makes a good test (only test external behavior, not implementation details)
+- The seams agreed with the user, where the tests attach, or "no tests needed" if the user agreed to that
 - Which modules will be tested
 - Prior art for the tests (i.e. similar types of tests in the codebase)
 
