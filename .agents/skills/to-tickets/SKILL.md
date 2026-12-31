@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet vertical slices, each declaring the tickets that **block** it.
 
-Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for published tickets.
+Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for published tickets, and follow its GitHub issue rule when reading issue references.
 
 ## Process
 
@@ -66,7 +66,7 @@ Return the Plane identifiers or local paths for review. The user starts `/implem
 
 Work the **frontier**: any ticket whose blockers are all done. For a purely linear chain that means top to bottom.
 
-Do NOT close or modify any parent issue, with one exception: when tickets are published under a Plane spec that has an estimate, clear the spec's estimate so the work isn't counted twice. If the Plane tools can't clear it, tell the user to.
+Do NOT close or modify any parent issue, with one exception: when tickets are published under a Plane spec that has an estimate, clear the spec's estimate so the work isn't counted twice. Then re-read the spec, and if the estimate is still there, ask the user to clear it.
 
 <local-ticket-template>
 

@@ -12,8 +12,8 @@ If passed a ticket reference, read it (and its spec, if any) and state its title
 
 Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references. Read the full work item and comments before building. Follow its GitHub issue rule when Plane is not connected. If given a local spec or ticket path, read that file and its linked local context.
 
-For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another. Skip /tdd for changes ponytail calls trivial.
+For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another.
 
-Before you change behaviour, use /tdd. Test seams named in the `/lazy` plan or the spec count as confirmed once the user invokes `/implement`. When the plan says "no tests needed", skip /tdd.
+Before you change behaviour, use /tdd. Skip it for changes ponytail calls trivial, and when the `/lazy` plan or the spec says "no tests needed". That phrase means adding no new tests, not even ponytail's small check; still run the existing tests and checks. Test seams named in the plan or spec count as confirmed once the user invokes `/implement`.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.

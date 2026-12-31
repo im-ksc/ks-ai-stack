@@ -16,7 +16,7 @@ Read the point scale with `project_estimate list_points`, taking the `estimate` 
 
 ## GitHub issues
 
-When the Plane tools are not connected, `/code-review`, `/implement`, and `/implement-spec` read GitHub issue references such as `#123` with `gh issue view <number> --comments`. When Plane is connected, ignore GitHub issue references. Either way, create new work only in Plane or local files.
+This rule covers every skill that reads issue references. When the Plane tools are not connected, read GitHub issue references such as `#123` with `gh issue view <number> --comments`. When Plane is connected, ignore GitHub issue references. Either way, create new work only in Plane or local files.
 
 ## Work items
 
