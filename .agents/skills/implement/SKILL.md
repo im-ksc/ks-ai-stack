@@ -14,6 +14,6 @@ Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for 
 
 For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another.
 
-Use /tdd where possible, at pre-agreed seams.
+Before you change behaviour, use /tdd.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
