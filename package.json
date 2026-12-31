@@ -1,8 +1,6 @@
 {
   "private": true,
   "scripts": {
-    "sync": "node scripts/sync.mjs",
-    "sync:mods": "node scripts/sync.mjs mods",
-    "sync:skills": "node scripts/sync.mjs skills"
+    "sync": "npx skills update -g"
   }
 }
