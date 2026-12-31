@@ -57,7 +57,7 @@ Skipped in the 2026-12-24 review: `/implement` committing and reviewing its own 
 
 Local differences to preserve:
 
-- `/lazy` plans and stops for a separate `/implement` invocation. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests.
+- `/lazy` plans and stops for a separate `/implement` invocation. `/implement` applies ponytail and validates; reviews, commits, and pushes need separate requests. `/implement` and `/implement-spec` skip `/tdd` for changes ponytail calls trivial.
 - Explicit `/implement-spec` invocation authorizes its local branches, commits, merges, and final review. Pushes, PR creation or readiness changes, PR comments, and tracker changes need explicit requests.
 - Published work uses Plane Engineering. New specs, tickets, and maps require publication approval; declined publication uses the invoking skill's local fallback. Specs use Backlog without readiness labels; accepted triage uses Todo.
 - `/code-review` leaves every `.scratch/` folder out of the reviewed diff and follows a ticket to its spec, with the ticket setting the scope. `/implement-spec` runs it from the integration checkout, with the whole spec in scope. Tickets name their source spec, since upstream's local tracker guide is not installed.

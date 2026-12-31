@@ -12,7 +12,7 @@ If passed a ticket reference, read it (and its spec, if any) and state its title
 
 Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for `ENG-N` references. Read the full work item and comments before building. If given a local spec or ticket path, read that file and its linked local context.
 
-For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another.
+For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another. Skip /tdd for changes ponytail calls trivial.
 
 Before you change behaviour, use /tdd.
 
