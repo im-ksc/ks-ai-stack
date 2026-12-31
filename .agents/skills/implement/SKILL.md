@@ -14,6 +14,6 @@ Use [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md) for 
 
 For coding work, read [ponytail](../ponytail/SKILL.md) and apply it throughout the implementation. Use its default level unless the user selects another. Skip /tdd for changes ponytail calls trivial.
 
-Before you change behaviour, use /tdd. Test seams named in the `/lazy` plan or the spec count as confirmed once the user invokes `/implement`.
+Before you change behaviour, use /tdd. Test seams named in the `/lazy` plan or the spec count as confirmed once the user invokes `/implement`. When the plan says "no tests needed", skip /tdd.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.

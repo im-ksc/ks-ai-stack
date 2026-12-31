@@ -22,7 +22,7 @@ The map is the canonical artifact. In Plane it is a work item labelled `wayfinde
 
 The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-For Plane operations, follow [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md)'s "Wayfinding operations" section. For a local map, use file links and the ticket fields below to find its frontier.
+For Plane operations, follow the "New work items" and "Wayfinding operations" sections of [Plane Engineering](../setup-matt-pocock-skills/issue-tracker-plane.md). For a local map, use file links and the ticket fields below to find its frontier.
 
 ### The map body
 
